@@ -1,0 +1,9 @@
+{
+  "variant": "baseline",
+  "seeds": [
+    7,
+    19
+  ],
+  "epochs": 40,
+  "batch_size": 8
+}

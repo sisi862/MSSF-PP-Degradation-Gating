@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "frame_id": "000000",
+  "coordinate_system": {
+    "type": "LiDAR",
+    "axes": "x forward, y left, z up",
+    "units": "meters; yaw radians",
+    "origin": "bottom_center",
+    "box_fields": [
+      "x",
+      "y",
+      "z",
+      "dx",
+      "dy",
+      "dz",
+      "yaw"
+    ],
+    "yaw": "zero along +x; positive toward +y"
+  },
+  "classes": [
+    "Pedestrian",
+    "Cyclist",
+    "Car",
+    "Truck"
+  ],
+  "display_score_threshold": 0.3,
+  "boxes": [
+    [
+      40.50286102294922,
+      -3.640237331390381,
+      -1.5588074922561646,
+      1.6645183563232422,
+      0.6606677770614624,
+      1.7295951843261719,
+      -0.08840429782867432
+    ],
+    [
+      9.427006721496582,
+      3.0605568885803223,
+      -0.7531211376190186,
+      1.848571538925171,
+      0.7789064645767212,
+      1.6199432611465454,
+      -0.1634657382965088
+    ],
+    [
+      42.33413314819336,
+      2.8732244968414307,
+      -1.2667312622070312,
+      4.794029712677002,
+      1.8520958423614502,
+      1.5881145000457764,
+      -0.07579624652862549
+    ],
+    [
+      10.27655029296875,
+      3.075068712234497,
+      -0.6796525716781616,
+      4.145846843719482,
+      1.7195496559143066,
+      1.4682966470718384,
+      -0.15378785133361816
+    ],
+    [
+      21.639663696289062,
+      2.6638193130493164,
+      -0.9590293169021606,
+      4.586133003234863,
+      1.845075011253357,
+      1.6012855768203735,
+      3.1608753204345703
+    ]
+  ],
+  "scores": [
+    0.3740631341934204,
+    0.16867025196552277,
+    0.9121897220611572,
+    0.5704532265663147,
+    0.1514217108488083
+  ],
+  "labels": [
+    1,
+    1,
+    2,
+    2,
+    2
+  ],
+  "display_indices": [
+    0,
+    2,
+    3
+  ],
+  "inputs": {
+    "image": "/data/yangxihao/MSSF_PP_Course_build/prepared_one_fixed/sample_input/training/image_2/000000.png",
+    "points": "/data/yangxihao/MSSF_PP_Course_build/prepared_one_fixed/training/velodyne_reduced/000000.bin",
+    "calibration": "/data/yangxihao/MSSF_PP_Course_build/prepared_one_fixed/sample_input/training/calib/000000.txt"
+  }
+}

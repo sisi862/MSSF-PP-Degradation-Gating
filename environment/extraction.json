@@ -1,0 +1,63 @@
+{
+  "source_commit": "9e75f7c71f4292c5a4f8b083dfff8cee62682b1a",
+  "checkpoint_sha256": "1cc85e5e483b25dc461007c6b3802e7d6c58ac8d25f7300eb8212fd457e50498",
+  "config_sha256": "b7f2f1c1055e90aa1c39346ba5b2b59c7bf32ed7ac85b695683c5cc90d7f6b66",
+  "registry_prefix": "Course",
+  "files": [
+    {
+      "source": "mmdet3d/models/detectors/voxelnet_fuse.py",
+      "target": "mssf_pp/models/detector.py",
+      "source_sha256": "62ee32559d164ad9a0c0cf1c37ec6e84430a79e6f2db0d721c2ed497af4262fa"
+    },
+    {
+      "source": "mmdet3d/models/backbones/second_fuse.py",
+      "target": "mssf_pp/models/backbone.py",
+      "source_sha256": "a435d781dbdece18daf2702c8c9fbcc69532ef85486e7ac819d39cede8d6ea25"
+    },
+    {
+      "source": "mmdet3d/models/middle_encoders/pillar_scatter_fuse.py",
+      "target": "mssf_pp/models/scatter.py",
+      "source_sha256": "24864f3ab36ff63e2d6d5ba5e5bf4a7d2609e84bd3cac9e4796da9396da2ac91"
+    },
+    {
+      "source": "mmdet3d/models/layers/fusion_layers/voxel_fusion.py",
+      "target": "mssf_pp/models/projection.py",
+      "source_sha256": "a0ffe800f062cb1c7415a347b1625a8234daa23915f2175833167fb4634d2922"
+    },
+    {
+      "source": "mmdet3d/models/layers/fusion_layers/voxel_fusion_block.py",
+      "target": "mssf_pp/models/fusion.py",
+      "source_sha256": "a714a31566145bbfc2661623e023ad6a0f82a428eaba90192e01c56c0eb8b723"
+    },
+    {
+      "source": "mmdet3d/models/layers/fusion_layers/simple_fusion_block.py",
+      "target": "mssf_pp/models/simple_fusion.py",
+      "source_sha256": "fb5f53f0579893c8bb1f02a5d0bd92a7d5127dbce03d48a3e89cc7582bc79d52"
+    },
+    {
+      "source": "mmdet3d/models/layers/fusion_layers/radar_img_cross_att.py",
+      "target": "mssf_pp/models/attention.py",
+      "source_sha256": "45ca26df2754ecfa096b87ad92396d19524db8ac9f6c70720bdcf9441667fe76"
+    },
+    {
+      "source": "mmdet3d/models/roi_heads/mask_heads/foreground_segmentation_head.py",
+      "target": "mssf_pp/models/semantic_head.py",
+      "source_sha256": "e237804de4fa645bdd7feca7a4c10f56dc0c90ddc64779cd350f0d05d9ead0ee"
+    },
+    {
+      "source": "mmdet3d/models/utils/voxel_aggregation_utils.py",
+      "target": "mssf_pp/models/voxel_aggregation_utils.py",
+      "source_sha256": "a9daff52e2c67a588d90f87c5244a037b9644ef177cd4bde50351703a6af9bcb"
+    },
+    {
+      "source": "mmdet3d/datasets/tj4d_dataset.py",
+      "target": "mssf_pp/data/dataset.py",
+      "source_sha256": "c9168ea0258825f2c376de472cfddec6f03cf38cb74d970580ab100d012471d7"
+    },
+    {
+      "source": "mmdet3d/evaluation/metrics/tj4d_metric.py",
+      "target": "mssf_pp/data/metric.py",
+      "source_sha256": "edc2d98d730136042bcfd3fc2eb12cb2acf63b4d44e114e098179b06bad96df7"
+    }
+  ]
+}

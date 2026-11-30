@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "python": "3.9.17 | packaged by conda-forge | (main, Aug 10 2023, 07:02:31) \n[GCC 12.3.0]",
+  "versions": {
+    "torch": {
+      "expected": "1.10.1+cu113",
+      "actual": "1.10.1+cu113"
+    },
+    "torchvision": {
+      "expected": "0.11.2+cu113",
+      "actual": "0.11.2+cu113"
+    },
+    "mmcv": {
+      "expected": "2.0.1",
+      "actual": "2.0.1"
+    },
+    "mmengine": {
+      "expected": "0.8.4",
+      "actual": "0.8.4"
+    },
+    "mmdet": {
+      "expected": "3.1.0",
+      "actual": "3.1.0"
+    },
+    "spconv-cu113": {
+      "expected": "2.3.6",
+      "actual": "2.3.6"
+    },
+    "cumm-cu113": {
+      "expected": "0.4.11",
+      "actual": "0.4.11"
+    },
+    "numpy": {
+      "expected": "1.24.3",
+      "actual": "1.24.3"
+    },
+    "numba": {
+      "expected": "0.57.1",
+      "actual": "0.57.1"
+    }
+  },
+  "cuda_available": true,
+  "runtime_path": "/data/yangxihao/MSSF_PP_Course_build/release_check/cache/framework/05a6181278a7116c0965c7158dca5088f5658ccdb43e14d06b704346d07722fe",
+  "mmdet3d_path": "/data/yangxihao/MSSF_PP_Course_build/release_check/cache/framework/05a6181278a7116c0965c7158dca5088f5658ccdb43e14d06b704346d07722fe/mmdet3d/__init__.py",
+  "problems": [],
+  "registered_detector": "<class 'mssf_pp.models.detector.VoxelNetFuse'>",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "compute_capability": [
+    8,
+    6
+  ],
+  "torch_arch_list": [
+    "sm_37",
+    "sm_50",
+    "sm_60",
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86"
+  ],
+  "voxelization_cuda": "passed"
+}

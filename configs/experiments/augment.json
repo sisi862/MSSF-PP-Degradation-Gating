@@ -1,0 +1,8 @@
+{
+  "variant": "augment",
+  "seeds": [
+    7
+  ],
+  "epochs": 40,
+  "batch_size": 8
+}

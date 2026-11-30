@@ -1,0 +1,16 @@
+{
+  "commit": "fb243f98653610d70c9bfcef9b61dbe0893dd928",
+  "working_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "config_sha256": "6765c059d3196bb5fd573256728d3a160816c52e33e8c1c76efeb9ace06b236c",
+  "experiment": {
+    "variant": "combined",
+    "seed": 7,
+    "condition": "clean",
+    "gate": true,
+    "augment": true
+  },
+  "physical_gpu": "5",
+  "input_weights": {
+    "/data/yangxihao/MSSF-PP-Team/assets/weights/image_pretrained.pth": "d6c60a2ce4030967d28ccc39d348b654987cece67a32ef77497c3fbc9b3d4745"
+  }
+}

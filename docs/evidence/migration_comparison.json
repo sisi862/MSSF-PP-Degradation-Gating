@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "state_dict_keys": 535,
+  "frames": [
+    {
+      "validation_index": 0,
+      "detections": 5,
+      "max_box_abs_error": 0.0,
+      "max_score_abs_error": 0.0
+    },
+    {
+      "validation_index": 680,
+      "detections": 7,
+      "max_box_abs_error": 0.0,
+      "max_score_abs_error": 0.0
+    },
+    {
+      "validation_index": 1360,
+      "detections": 11,
+      "max_box_abs_error": 0.0,
+      "max_score_abs_error": 0.0
+    }
+  ],
+  "reference": "unchanged original classes in hash-locked runtime snapshot"
+}

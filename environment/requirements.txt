@@ -1,0 +1,27 @@
+# Runtime dependencies; versions are pinned in constraints.txt.
+torch==1.10.1+cu113
+torchvision==0.11.2+cu113
+mmcv==2.0.1
+mmengine==0.8.4
+mmdet==3.1.0
+spconv-cu113==2.3.6
+cumm-cu113==0.4.11
+torch-scatter==2.0.9
+numpy==1.24.3
+numba==0.57.1
+scipy==1.11.2
+scikit-image==0.21.0
+scikit-learn==1.6.1
+matplotlib==3.5.2
+opencv-python==4.8.0.76
+nuscenes-devkit==1.1.10
+lyft-dataset-sdk==0.0.8
+pandas==2.3.3
+Shapely==1.8.5
+pyquaternion==0.9.9
+pycocotools==2.0.11
+tensorboard==2.11.2
+protobuf==3.20.3
+terminaltables==3.1.10
+trimesh==3.23.5
+setuptools==80.9.0

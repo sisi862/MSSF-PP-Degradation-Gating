@@ -1,0 +1,13 @@
+diff --git a/mmdet3d/models/middle_encoders/pillar_scatter_fuse.py b/mmdet3d/models/middle_encoders/pillar_scatter_fuse.py
+index 02a2fe8..1bd8d8c 100644
+--- a/mmdet3d/models/middle_encoders/pillar_scatter_fuse.py
++++ b/mmdet3d/models/middle_encoders/pillar_scatter_fuse.py
+@@ -530,7 +530,7 @@ class PointPillarsScatterFuse(nn.Module):
+                                          self.nx)
+         if self.use_img:
+             if self.no_pillar:
+-                batch_canvas = x
++                batch_canvas = x         
+             else:
+                 batch_canvas = torch.cat([batch_canvas, x], dim=1)
+         return batch_canvas, seg_results_dict

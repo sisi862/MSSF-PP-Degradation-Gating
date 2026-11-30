@@ -1,0 +1,17 @@
+{
+  "source_commit": "9e75f7c71f4292c5a4f8b083dfff8cee62682b1a",
+  "archive_sha256": "05a6181278a7116c0965c7158dca5088f5658ccdb43e14d06b704346d07722fe",
+  "versions": {
+    "torch": "1.10.1+cu113",
+    "torchvision": "0.11.2+cu113",
+    "mmcv": "2.0.1",
+    "mmengine": "0.8.4",
+    "mmdet": "3.1.0",
+    "spconv-cu113": "2.3.6",
+    "cumm-cu113": "0.4.11",
+    "numpy": "1.24.3",
+    "numba": "0.57.1"
+  },
+  "python": "3.9",
+  "runtime_zip": "mssf-runtime.zip"
+}

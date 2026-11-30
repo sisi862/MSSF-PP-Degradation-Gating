@@ -1,0 +1,3 @@
+export const edges=[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
+export function corners(b){const[x,y,z,dx,dy,dz,a]=b,c=Math.cos(a),s=Math.sin(a);return [[-1,-1,0],[-1,1,0],[1,1,0],[1,-1,0],[-1,-1,1],[-1,1,1],[1,1,1],[1,-1,1]].map(([u,v,w])=>[x+c*u*dx/2-s*v*dy/2,y+s*u*dx/2+c*v*dy/2,z+w*dz])}
+export function project(p,m){const q=m.map(row=>row.reduce((sum,v,i)=>sum+v*([...p,1][i]),0));return q[2]>.05?[q[0]/q[2],q[1]/q[2]]:null}

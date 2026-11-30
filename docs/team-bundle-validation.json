@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-24",
+  "environment": "Linux Python3.9.17 RTX3090; existing MSSF environment",
+  "fresh_wsl_install_verified": false,
+  "dataset_archive": "MSSF-PP-Team-Full-TJ4D.zip",
+  "archive_entries_before_validation_report": 54379,
+  "stages": [
+    {
+      "stage": "verify",
+      "exit_code": 0
+    },
+    {
+      "stage": "verify-data",
+      "exit_code": 0
+    },
+    {
+      "stage": "evaluate-first-3-full-data",
+      "exit_code": 0
+    },
+    {
+      "stage": "train-full-split-2-iters",
+      "exit_code": 0
+    }
+  ],
+  "automatic_full_dataset_paths_verified": true,
+  "tested_entrypoint_sha256": {
+    "team.py": "25d6263443ab4fd4cc411f462920b745dee2e75a22b899f535405d6bf3e481a4",
+    "mssf_pp/data/bundle.py": "4ea65dc84994b802fd0224e41b4addda042d9fd76d746092f693ecb615744e84",
+    "mssf_pp/runtime.py": "12f9ab892b7610b6954b380342ebdb040b6570c19d881aff59222bdc3d11a1e4",
+    "mssf_pp/experiments.py": "1586122ade98e0e89ae48566ababa461f1dbe2c0d93f740e66666768eed109e8",
+    "scripts/course.py": "5f120eb2e3c34432b944a335033093da2b077faf76c1c3d82a4a258da6c97e7d"
+  },
+  "prior_sample_validation": "docs/prior-sample-bundle-validation.json"
+}
